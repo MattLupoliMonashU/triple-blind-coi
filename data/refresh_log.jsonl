@@ -325,3 +325,13 @@
 {"run_id": "20261128T094034Z", "timestamp": "2026-11-28T09:40:37.951464+00:00", "scholar": "Kristina McElheran", "status": "no_change", "changes": {}}
 {"run_id": "20261128T094034Z", "timestamp": "2026-11-28T09:40:38.290191+00:00", "scholar": "Jason S. Snyder", "status": "no_change", "changes": {}}
 {"run_id": "20261128T094034Z", "timestamp": "2026-11-28T09:40:34.194536+00:00", "scholar": "__summary__", "status": "summary", "changes": {"total_checked": 9, "updated": 2, "no_change": 7, "fetch_failed": 0}}
+{"run_id": "20261129T094257Z", "timestamp": "2026-11-29T09:42:57.210103+00:00", "scholar": "Jason S. Snyder", "status": "updated", "changes": {"note": "first_fetch"}}
+{"run_id": "20261129T094257Z", "timestamp": "2026-11-29T09:42:57.887085+00:00", "scholar": "Jason S. Snyder", "status": "no_change", "changes": {}}
+{"run_id": "20261129T094257Z", "timestamp": "2026-11-29T09:42:58.486062+00:00", "scholar": "Todd R. Zenger", "status": "no_change", "changes": {}}
+{"run_id": "20261129T094257Z", "timestamp": "2026-11-29T09:42:59.213489+00:00", "scholar": "Kristina McElheran", "status": "no_change", "changes": {}}
+{"run_id": "20261129T094257Z", "timestamp": "2026-11-29T09:42:59.681246+00:00", "scholar": "Lamar Pierce", "status": "no_change", "changes": {}}
+{"run_id": "20261129T094257Z", "timestamp": "2026-11-29T09:43:00.224389+00:00", "scholar": "Evan Rawley", "status": "no_change", "changes": {}}
+{"run_id": "20261129T094257Z", "timestamp": "2026-11-29T09:43:00.679096+00:00", "scholar": "Dennis Zhang", "status": "no_change", "changes": {}}
+{"run_id": "20261129T094257Z", "timestamp": "2026-11-29T09:43:01.180369+00:00", "scholar": "Liangbing Hu", "status": "updated", "changes": {"removed_coauthors": ["Hua Xu", "Steven M. Anlage"]}}
+{"run_id": "20261129T094257Z", "timestamp": "2026-11-29T09:43:02.120853+00:00", "scholar": "Todd R. Zenger", "status": "updated", "changes": {"note": "first_fetch"}}
+{"run_id": "20261129T094257Z", "timestamp": "2026-11-29T09:42:57.208471+00:00", "scholar": "__summary__", "status": "summary", "changes": {"total_checked": 9, "updated": 3, "no_change": 6, "fetch_failed": 0}}

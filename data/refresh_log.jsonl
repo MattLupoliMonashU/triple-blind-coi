@@ -418,3 +418,14 @@
 {"run_id": "20261208T124120Z", "timestamp": "2026-12-08T12:41:25.151585+00:00", "scholar": "Jason Scott Snyder", "status": "updated", "changes": {"note": "first_fetch"}}
 {"run_id": "20261208T124120Z", "timestamp": "2026-12-08T12:41:25.775792+00:00", "scholar": "Dennis Zhang", "status": "no_change", "changes": {}}
 {"run_id": "20261208T124120Z", "timestamp": "2026-12-08T12:41:20.020605+00:00", "scholar": "__summary__", "status": "summary", "changes": {"total_checked": 10, "updated": 2, "no_change": 8, "fetch_failed": 0}}
+{"run_id": "20261209T140214Z", "timestamp": "2026-12-09T14:02:14.395386+00:00", "scholar": "Jason Scott Snyder", "status": "no_change", "changes": {}}
+{"run_id": "20261209T140214Z", "timestamp": "2026-12-09T14:02:15.655815+00:00", "scholar": "Evan Rawley", "status": "updated", "changes": {}}
+{"run_id": "20261209T140214Z", "timestamp": "2026-12-09T14:02:16.743301+00:00", "scholar": "Kristina McElheran", "status": "updated", "changes": {"updated_coauthor_recency": [{"id": "https://openalex.org/A5024342981", "old_year": 2020, "new_year": 2022}, {"id": "https://openalex.org/A5004592401", "old_year": 2020, "new_year": 2022}, {"id": "https://openalex.org/A5051656604", "old_year": 2020, "new_year": 2022}]}}
+{"run_id": "20261209T140214Z", "timestamp": "2026-12-09T14:02:17.608049+00:00", "scholar": "Jason Scott Snyder", "status": "no_change", "changes": {}}
+{"run_id": "20261209T140214Z", "timestamp": "2026-12-09T14:02:18.414857+00:00", "scholar": "Todd R. Zenger", "status": "updated", "changes": {"new_institutions": ["Michigan State University", "University of Chicago", "Universit\u00e0 della Svizzera italiana", "ETH Zurich", "Massachusetts Institute of Technology", "Brigham Young University", "University of Southern California", "Harvard University", "Bocconi University"]}}
+{"run_id": "20261209T140214Z", "timestamp": "2026-12-09T14:02:19.429870+00:00", "scholar": "Dennis Zhang", "status": "no_change", "changes": {}}
+{"run_id": "20261209T140214Z", "timestamp": "2026-12-09T14:02:20.308677+00:00", "scholar": "Lamar Pierce", "status": "updated", "changes": {"new_institutions": ["University of Maryland, College Park", "INSEAD", "Aarhus University"], "removed_institutions": ["IZA - Institute of Labor Economics"]}}
+{"run_id": "20261209T140214Z", "timestamp": "2026-12-09T14:02:21.505694+00:00", "scholar": "Todd R. Zenger", "status": "updated", "changes": {"note": "first_fetch"}}
+{"run_id": "20261209T140214Z", "timestamp": "2026-12-09T14:02:22.470037+00:00", "scholar": "Jason Scott Snyder", "status": "updated", "changes": {"note": "first_fetch"}}
+{"run_id": "20261209T140214Z", "timestamp": "2026-12-09T14:02:23.425630+00:00", "scholar": "Liangbing Hu", "status": "no_change", "changes": {}}
+{"run_id": "20261209T140214Z", "timestamp": "2026-12-09T14:02:14.393978+00:00", "scholar": "__summary__", "status": "summary", "changes": {"total_checked": 10, "updated": 6, "no_change": 4, "fetch_failed": 0}}

@@ -440,3 +440,14 @@
 {"run_id": "20261210T161406Z", "timestamp": "2026-12-10T16:14:11.165020+00:00", "scholar": "Jason Scott Snyder", "status": "no_change", "changes": {}}
 {"run_id": "20261210T161406Z", "timestamp": "2026-12-10T16:14:11.936215+00:00", "scholar": "Jason Scott Snyder", "status": "updated", "changes": {"note": "first_fetch"}}
 {"run_id": "20261210T161406Z", "timestamp": "2026-12-10T16:14:06.410645+00:00", "scholar": "__summary__", "status": "summary", "changes": {"total_checked": 10, "updated": 2, "no_change": 8, "fetch_failed": 0}}
+{"run_id": "20261211T172817Z", "timestamp": "2026-12-11T17:28:17.872990+00:00", "scholar": "Liangbing Hu", "status": "updated", "changes": {"removed_coauthors": ["Zhen Liu"]}}
+{"run_id": "20261211T172817Z", "timestamp": "2026-12-11T17:28:19.548629+00:00", "scholar": "Lamar Pierce", "status": "no_change", "changes": {}}
+{"run_id": "20261211T172817Z", "timestamp": "2026-12-11T17:28:20.425518+00:00", "scholar": "Jason Scott Snyder", "status": "updated", "changes": {"note": "first_fetch"}}
+{"run_id": "20261211T172817Z", "timestamp": "2026-12-11T17:28:21.349526+00:00", "scholar": "Todd R. Zenger", "status": "updated", "changes": {"note": "first_fetch"}}
+{"run_id": "20261211T172817Z", "timestamp": "2026-12-11T17:28:22.397363+00:00", "scholar": "Kristina McElheran", "status": "updated", "changes": {}}
+{"run_id": "20261211T172817Z", "timestamp": "2026-12-11T17:28:22.978511+00:00", "scholar": "Evan Rawley", "status": "updated", "changes": {}}
+{"run_id": "20261211T172817Z", "timestamp": "2026-12-11T17:28:23.719777+00:00", "scholar": "Todd R. Zenger", "status": "no_change", "changes": {}}
+{"run_id": "20261211T172817Z", "timestamp": "2026-12-11T17:28:24.678879+00:00", "scholar": "Jason Scott Snyder", "status": "updated", "changes": {"removed_coauthors": ["Bonnie A. Lee"]}}
+{"run_id": "20261211T172817Z", "timestamp": "2026-12-11T17:28:25.538832+00:00", "scholar": "Dennis Zhang", "status": "updated", "changes": {"removed_coauthors": ["Jun Li"], "updated_coauthor_recency": [{"id": "https://openalex.org/A5100373171", "old_year": 2024, "new_year": 2025}]}}
+{"run_id": "20261211T172817Z", "timestamp": "2026-12-11T17:28:26.346236+00:00", "scholar": "Jason Scott Snyder", "status": "no_change", "changes": {}}
+{"run_id": "20261211T172817Z", "timestamp": "2026-12-11T17:28:17.871842+00:00", "scholar": "__summary__", "status": "summary", "changes": {"total_checked": 10, "updated": 7, "no_change": 3, "fetch_failed": 0}}

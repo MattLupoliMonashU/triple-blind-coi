@@ -451,3 +451,14 @@
 {"run_id": "20261211T172817Z", "timestamp": "2026-12-11T17:28:25.538832+00:00", "scholar": "Dennis Zhang", "status": "updated", "changes": {"removed_coauthors": ["Jun Li"], "updated_coauthor_recency": [{"id": "https://openalex.org/A5100373171", "old_year": 2024, "new_year": 2025}]}}
 {"run_id": "20261211T172817Z", "timestamp": "2026-12-11T17:28:26.346236+00:00", "scholar": "Jason Scott Snyder", "status": "no_change", "changes": {}}
 {"run_id": "20261211T172817Z", "timestamp": "2026-12-11T17:28:17.871842+00:00", "scholar": "__summary__", "status": "summary", "changes": {"total_checked": 10, "updated": 7, "no_change": 3, "fetch_failed": 0}}
+{"run_id": "20261212T162049Z", "timestamp": "2026-12-12T16:20:49.287386+00:00", "scholar": "Jason Scott Snyder", "status": "no_change", "changes": {}}
+{"run_id": "20261212T162049Z", "timestamp": "2026-12-12T16:20:50.348462+00:00", "scholar": "Kristina McElheran", "status": "no_change", "changes": {}}
+{"run_id": "20261212T162049Z", "timestamp": "2026-12-12T16:20:50.966974+00:00", "scholar": "Liangbing Hu", "status": "no_change", "changes": {}}
+{"run_id": "20261212T162049Z", "timestamp": "2026-12-12T16:20:51.981101+00:00", "scholar": "Jason Scott Snyder", "status": "updated", "changes": {"note": "first_fetch"}}
+{"run_id": "20261212T162049Z", "timestamp": "2026-12-12T16:20:52.447488+00:00", "scholar": "Jason Scott Snyder", "status": "updated", "changes": {"removed_coauthors": ["Bonnie A. Lee"]}}
+{"run_id": "20261212T162049Z", "timestamp": "2026-12-12T16:20:53.468357+00:00", "scholar": "Lamar Pierce", "status": "no_change", "changes": {}}
+{"run_id": "20261212T162049Z", "timestamp": "2026-12-12T16:20:54.232516+00:00", "scholar": "Todd R. Zenger", "status": "updated", "changes": {"note": "first_fetch"}}
+{"run_id": "20261212T162049Z", "timestamp": "2026-12-12T16:20:54.801753+00:00", "scholar": "Evan Rawley", "status": "no_change", "changes": {}}
+{"run_id": "20261212T162049Z", "timestamp": "2026-12-12T16:20:55.148434+00:00", "scholar": "Todd R. Zenger", "status": "no_change", "changes": {}}
+{"run_id": "20261212T162049Z", "timestamp": "2026-12-12T16:20:55.724505+00:00", "scholar": "Dennis Zhang", "status": "no_change", "changes": {}}
+{"run_id": "20261212T162049Z", "timestamp": "2026-12-12T16:20:49.286232+00:00", "scholar": "__summary__", "status": "summary", "changes": {"total_checked": 10, "updated": 3, "no_change": 7, "fetch_failed": 0}}

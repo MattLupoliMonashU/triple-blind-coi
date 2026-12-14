@@ -473,3 +473,14 @@
 {"run_id": "20261213T152036Z", "timestamp": "2026-12-13T15:20:41.729690+00:00", "scholar": "Jason Scott Snyder", "status": "updated", "changes": {"note": "first_fetch"}}
 {"run_id": "20261213T152036Z", "timestamp": "2026-12-13T15:20:42.587319+00:00", "scholar": "Liangbing Hu", "status": "no_change", "changes": {}}
 {"run_id": "20261213T152036Z", "timestamp": "2026-12-13T15:20:36.589998+00:00", "scholar": "__summary__", "status": "summary", "changes": {"total_checked": 10, "updated": 3, "no_change": 7, "fetch_failed": 0}}
+{"run_id": "20261214T164214Z", "timestamp": "2026-12-14T16:42:14.970011+00:00", "scholar": "Dennis Zhang", "status": "no_change", "changes": {}}
+{"run_id": "20261214T164214Z", "timestamp": "2026-12-14T16:42:16.117503+00:00", "scholar": "Jason Scott Snyder", "status": "updated", "changes": {"removed_coauthors": ["Bonnie A. Lee"]}}
+{"run_id": "20261214T164214Z", "timestamp": "2026-12-14T16:42:16.973832+00:00", "scholar": "Liangbing Hu", "status": "no_change", "changes": {}}
+{"run_id": "20261214T164214Z", "timestamp": "2026-12-14T16:42:19.366532+00:00", "scholar": "Evan Rawley", "status": "no_change", "changes": {}}
+{"run_id": "20261214T164214Z", "timestamp": "2026-12-14T16:42:20.555117+00:00", "scholar": "Kristina McElheran", "status": "no_change", "changes": {}}
+{"run_id": "20261214T164214Z", "timestamp": "2026-12-14T16:42:21.422762+00:00", "scholar": "Lamar Pierce", "status": "no_change", "changes": {}}
+{"run_id": "20261214T164214Z", "timestamp": "2026-12-14T16:42:22.675471+00:00", "scholar": "Jason Scott Snyder", "status": "updated", "changes": {"note": "first_fetch"}}
+{"run_id": "20261214T164214Z", "timestamp": "2026-12-14T16:42:23.702641+00:00", "scholar": "Todd R. Zenger", "status": "no_change", "changes": {}}
+{"run_id": "20261214T164214Z", "timestamp": "2026-12-14T16:42:24.677301+00:00", "scholar": "Todd R. Zenger", "status": "updated", "changes": {"note": "first_fetch"}}
+{"run_id": "20261214T164214Z", "timestamp": "2026-12-14T16:42:25.741088+00:00", "scholar": "Jason Scott Snyder", "status": "no_change", "changes": {}}
+{"run_id": "20261214T164214Z", "timestamp": "2026-12-14T16:42:14.968817+00:00", "scholar": "__summary__", "status": "summary", "changes": {"total_checked": 10, "updated": 3, "no_change": 7, "fetch_failed": 0}}

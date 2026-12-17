@@ -506,3 +506,14 @@
 {"run_id": "20261216T130325Z", "timestamp": "2026-12-16T13:03:31.942758+00:00", "scholar": "Jason Scott Snyder", "status": "updated", "changes": {"note": "first_fetch"}}
 {"run_id": "20261216T130325Z", "timestamp": "2026-12-16T13:03:32.794183+00:00", "scholar": "Liangbing Hu", "status": "no_change", "changes": {}}
 {"run_id": "20261216T130325Z", "timestamp": "2026-12-16T13:03:25.156862+00:00", "scholar": "__summary__", "status": "summary", "changes": {"total_checked": 10, "updated": 3, "no_change": 7, "fetch_failed": 0}}
+{"run_id": "20261217T075722Z", "timestamp": "2026-12-17T07:57:22.606266+00:00", "scholar": "Jason Scott Snyder", "status": "no_change", "changes": {}}
+{"run_id": "20261217T075722Z", "timestamp": "2026-12-17T07:57:24.067976+00:00", "scholar": "Liangbing Hu", "status": "no_change", "changes": {}}
+{"run_id": "20261217T075722Z", "timestamp": "2026-12-17T07:57:25.922163+00:00", "scholar": "Lamar Pierce", "status": "no_change", "changes": {}}
+{"run_id": "20261217T075722Z", "timestamp": "2026-12-17T07:57:26.928339+00:00", "scholar": "Dennis Zhang", "status": "no_change", "changes": {}}
+{"run_id": "20261217T075722Z", "timestamp": "2026-12-17T07:57:28.706885+00:00", "scholar": "Jason Scott Snyder", "status": "updated", "changes": {"removed_coauthors": ["Bonnie A. Lee"]}}
+{"run_id": "20261217T075722Z", "timestamp": "2026-12-17T07:57:29.657946+00:00", "scholar": "Todd R. Zenger", "status": "updated", "changes": {"note": "first_fetch"}}
+{"run_id": "20261217T075722Z", "timestamp": "2026-12-17T07:57:30.676894+00:00", "scholar": "Kristina McElheran", "status": "no_change", "changes": {}}
+{"run_id": "20261217T075722Z", "timestamp": "2026-12-17T07:57:31.570190+00:00", "scholar": "Jason Scott Snyder", "status": "updated", "changes": {"note": "first_fetch"}}
+{"run_id": "20261217T075722Z", "timestamp": "2026-12-17T07:57:32.670996+00:00", "scholar": "Evan Rawley", "status": "no_change", "changes": {}}
+{"run_id": "20261217T075722Z", "timestamp": "2026-12-17T07:57:33.393407+00:00", "scholar": "Todd R. Zenger", "status": "no_change", "changes": {}}
+{"run_id": "20261217T075722Z", "timestamp": "2026-12-17T07:57:22.605172+00:00", "scholar": "__summary__", "status": "summary", "changes": {"total_checked": 10, "updated": 3, "no_change": 7, "fetch_failed": 0}}

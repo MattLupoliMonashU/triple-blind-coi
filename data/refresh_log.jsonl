@@ -564,3 +564,15 @@
 {"run_id": "20261221T081505Z", "timestamp": "2026-12-21T08:15:12.456144+00:00", "scholar": "Lamar Pierce", "status": "no_change", "changes": {}}
 {"run_id": "20261221T081505Z", "timestamp": "2026-12-21T08:15:13.193317+00:00", "scholar": "Todd R. Zenger", "status": "no_change", "changes": {}}
 {"run_id": "20261221T081505Z", "timestamp": "2026-12-21T08:15:05.458103+00:00", "scholar": "__summary__", "status": "summary", "changes": {"total_checked": 11, "updated": 3, "no_change": 8, "fetch_failed": 0}}
+{"run_id": "20261222T081926Z", "timestamp": "2026-12-22T08:19:26.198269+00:00", "scholar": "Todd R. Zenger", "status": "updated", "changes": {"note": "first_fetch"}}
+{"run_id": "20261222T081926Z", "timestamp": "2026-12-22T08:19:27.337577+00:00", "scholar": "Jason Scott Snyder", "status": "updated", "changes": {"removed_coauthors": ["Bonnie A. Lee"]}}
+{"run_id": "20261222T081926Z", "timestamp": "2026-12-22T08:19:28.196916+00:00", "scholar": "Todd R. Zenger", "status": "no_change", "changes": {}}
+{"run_id": "20261222T081926Z", "timestamp": "2026-12-22T08:19:28.975212+00:00", "scholar": "Kristina McElheran", "status": "no_change", "changes": {}}
+{"run_id": "20261222T081926Z", "timestamp": "2026-12-22T08:19:29.917878+00:00", "scholar": "Jason Scott Snyder", "status": "no_change", "changes": {}}
+{"run_id": "20261222T081926Z", "timestamp": "2026-12-22T08:19:30.876054+00:00", "scholar": "Lamar Pierce", "status": "no_change", "changes": {}}
+{"run_id": "20261222T081926Z", "timestamp": "2026-12-22T08:19:31.729699+00:00", "scholar": "Dennis J. Zhang", "status": "no_change", "changes": {}}
+{"run_id": "20261222T081926Z", "timestamp": "2026-12-22T08:19:32.760010+00:00", "scholar": "Dennis J. Zhang", "status": "no_change", "changes": {}}
+{"run_id": "20261222T081926Z", "timestamp": "2026-12-22T08:19:34.194702+00:00", "scholar": "Jason Scott Snyder", "status": "updated", "changes": {"note": "first_fetch"}}
+{"run_id": "20261222T081926Z", "timestamp": "2026-12-22T08:19:34.986969+00:00", "scholar": "Evan Rawley", "status": "no_change", "changes": {}}
+{"run_id": "20261222T081926Z", "timestamp": "2026-12-22T08:19:35.593989+00:00", "scholar": "Liangbing Hu", "status": "updated", "changes": {"removed_coauthors": ["C. Chen"]}}
+{"run_id": "20261222T081926Z", "timestamp": "2026-12-22T08:19:26.197098+00:00", "scholar": "__summary__", "status": "summary", "changes": {"total_checked": 11, "updated": 4, "no_change": 7, "fetch_failed": 0}}

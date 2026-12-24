@@ -588,3 +588,15 @@
 {"run_id": "20261223T080934Z", "timestamp": "2026-12-23T08:09:46.437035+00:00", "scholar": "Liangbing Hu", "status": "updated", "changes": {"new_coauthors": ["Lu Wang"]}}
 {"run_id": "20261223T080934Z", "timestamp": "2026-12-23T08:09:47.813006+00:00", "scholar": "Kristina McElheran", "status": "no_change", "changes": {}}
 {"run_id": "20261223T080934Z", "timestamp": "2026-12-23T08:09:34.980957+00:00", "scholar": "__summary__", "status": "summary", "changes": {"total_checked": 11, "updated": 5, "no_change": 6, "fetch_failed": 0}}
+{"run_id": "20261224T080726Z", "timestamp": "2026-12-24T08:07:26.353513+00:00", "scholar": "Lamar Pierce", "status": "updated", "changes": {"new_coauthors": ["Jason Snyder"]}}
+{"run_id": "20261224T080726Z", "timestamp": "2026-12-24T08:07:27.708258+00:00", "scholar": "Dennis J. Zhang", "status": "updated", "changes": {"new_coauthors": ["Maximiliano Udenio"], "removed_coauthors": ["Ming Hu", "Maxi Udenio", "Mengxin Wang"], "updated_coauthor_recency": [{"id": "https://openalex.org/A5084501146", "old_year": 2020, "new_year": 2026}]}}
+{"run_id": "20261224T080726Z", "timestamp": "2026-12-24T08:07:28.883201+00:00", "scholar": "Dennis J. Zhang", "status": "updated", "changes": {"new_coauthors": ["Maximiliano Udenio"], "removed_coauthors": ["Ming Hu", "Maxi Udenio", "Mengxin Wang"], "updated_coauthor_recency": [{"id": "https://openalex.org/A5084501146", "old_year": 2020, "new_year": 2026}]}}
+{"run_id": "20261224T080726Z", "timestamp": "2026-12-24T08:07:30.299028+00:00", "scholar": "Todd R. Zenger", "status": "updated", "changes": {"new_coauthors": ["R. Edward Freeman"], "removed_coauthors": ["Edward Freeman"]}}
+{"run_id": "20261224T080726Z", "timestamp": "2026-12-24T08:07:30.975987+00:00", "scholar": "Kristina McElheran", "status": "no_change", "changes": {}}
+{"run_id": "20261224T080726Z", "timestamp": "2026-12-24T08:07:32.005567+00:00", "scholar": "Jason Scott Snyder", "status": "updated", "changes": {"new_coauthors": ["T.\u00a0R. Zhang", "Rachel Smith", "Likitha Mallela"]}}
+{"run_id": "20261224T080726Z", "timestamp": "2026-12-24T08:07:33.349228+00:00", "scholar": "Jason Scott Snyder", "status": "updated", "changes": {"new_coauthors": ["T.\u00a0R. Zhang", "Rachel Smith", "Likitha Mallela"], "removed_coauthors": ["Bonnie A. Lee"]}}
+{"run_id": "20261224T080726Z", "timestamp": "2026-12-24T08:07:35.148587+00:00", "scholar": "Jason Scott Snyder", "status": "updated", "changes": {"note": "first_fetch"}}
+{"run_id": "20261224T080726Z", "timestamp": "2026-12-24T08:07:36.084956+00:00", "scholar": "Todd R. Zenger", "status": "updated", "changes": {"note": "first_fetch"}}
+{"run_id": "20261224T080726Z", "timestamp": "2026-12-24T08:07:36.880389+00:00", "scholar": "Liangbing Hu", "status": "no_change", "changes": {}}
+{"run_id": "20261224T080726Z", "timestamp": "2026-12-24T08:07:39.393834+00:00", "scholar": "Evan Rawley", "status": "no_change", "changes": {}}
+{"run_id": "20261224T080726Z", "timestamp": "2026-12-24T08:07:26.351844+00:00", "scholar": "__summary__", "status": "summary", "changes": {"total_checked": 11, "updated": 8, "no_change": 3, "fetch_failed": 0}}

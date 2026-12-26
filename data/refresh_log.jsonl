@@ -612,3 +612,15 @@
 {"run_id": "20261225T082604Z", "timestamp": "2026-12-25T08:26:15.009799+00:00", "scholar": "Jason Scott Snyder", "status": "no_change", "changes": {}}
 {"run_id": "20261225T082604Z", "timestamp": "2026-12-25T08:26:15.808790+00:00", "scholar": "Evan Rawley", "status": "updated", "changes": {"removed_coauthors": ["Robert Seamans"]}}
 {"run_id": "20261225T082604Z", "timestamp": "2026-12-25T08:26:04.161710+00:00", "scholar": "__summary__", "status": "summary", "changes": {"total_checked": 11, "updated": 6, "no_change": 5, "fetch_failed": 0}}
+{"run_id": "20261226T080026Z", "timestamp": "2026-12-26T08:00:26.674277+00:00", "scholar": "Todd R. Zenger", "status": "no_change", "changes": {}}
+{"run_id": "20261226T080026Z", "timestamp": "2026-12-26T08:00:29.166110+00:00", "scholar": "Dennis J. Zhang", "status": "no_change", "changes": {}}
+{"run_id": "20261226T080026Z", "timestamp": "2026-12-26T08:00:30.500548+00:00", "scholar": "Kristina McElheran", "status": "no_change", "changes": {}}
+{"run_id": "20261226T080026Z", "timestamp": "2026-12-26T08:00:31.819301+00:00", "scholar": "Jason Scott Snyder", "status": "no_change", "changes": {}}
+{"run_id": "20261226T080026Z", "timestamp": "2026-12-26T08:00:33.110679+00:00", "scholar": "Dennis J. Zhang", "status": "updated", "changes": {"new_coauthors": ["Maximiliano Udenio"], "removed_coauthors": ["Ming Hu", "Maxi Udenio", "Mengxin Wang"], "updated_coauthor_recency": [{"id": "https://openalex.org/A5084501146", "old_year": 2020, "new_year": 2026}]}}
+{"run_id": "20261226T080026Z", "timestamp": "2026-12-26T08:00:35.053733+00:00", "scholar": "Jason Scott Snyder", "status": "updated", "changes": {"new_coauthors": ["T.\u00a0R. Zhang", "Rachel Smith", "Likitha Mallela"], "removed_coauthors": ["Bonnie A. Lee"]}}
+{"run_id": "20261226T080026Z", "timestamp": "2026-12-26T08:00:36.203420+00:00", "scholar": "Jason Scott Snyder", "status": "updated", "changes": {"note": "first_fetch"}}
+{"run_id": "20261226T080026Z", "timestamp": "2026-12-26T08:00:36.990245+00:00", "scholar": "Evan Rawley", "status": "no_change", "changes": {}}
+{"run_id": "20261226T080026Z", "timestamp": "2026-12-26T08:00:38.388049+00:00", "scholar": "Liangbing Hu", "status": "no_change", "changes": {}}
+{"run_id": "20261226T080026Z", "timestamp": "2026-12-26T08:00:40.081066+00:00", "scholar": "Lamar Pierce", "status": "no_change", "changes": {}}
+{"run_id": "20261226T080026Z", "timestamp": "2026-12-26T08:00:41.074497+00:00", "scholar": "Todd R. Zenger", "status": "updated", "changes": {"note": "first_fetch"}}
+{"run_id": "20261226T080026Z", "timestamp": "2026-12-26T08:00:26.672391+00:00", "scholar": "__summary__", "status": "summary", "changes": {"total_checked": 11, "updated": 4, "no_change": 7, "fetch_failed": 0}}

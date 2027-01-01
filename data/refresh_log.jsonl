@@ -684,3 +684,15 @@
 {"run_id": "20261231T085128Z", "timestamp": "2026-12-31T08:51:38.398369+00:00", "scholar": "Evan Rawley", "status": "no_change", "changes": {}}
 {"run_id": "20261231T085128Z", "timestamp": "2026-12-31T08:51:38.912021+00:00", "scholar": "Dennis J. Zhang", "status": "updated", "changes": {"new_coauthors": ["Jing-Sheng Jeannette Song", "Maximiliano Udenio"], "removed_coauthors": ["Ming Hu", "Jing-Sheng Song", "Maxi Udenio", "Mengxin Wang"], "updated_coauthor_recency": [{"id": "https://openalex.org/A5084501146", "old_year": 2020, "new_year": 2026}]}}
 {"run_id": "20261231T085128Z", "timestamp": "2026-12-31T08:51:28.745790+00:00", "scholar": "__summary__", "status": "summary", "changes": {"total_checked": 11, "updated": 5, "no_change": 6, "fetch_failed": 0}}
+{"run_id": "20270101T090735Z", "timestamp": "2027-01-01T09:07:35.344404+00:00", "scholar": "Evan Rawley", "status": "no_change", "changes": {}}
+{"run_id": "20270101T090735Z", "timestamp": "2027-01-01T09:07:35.808812+00:00", "scholar": "Liangbing Hu", "status": "no_change", "changes": {}}
+{"run_id": "20270101T090735Z", "timestamp": "2027-01-01T09:07:36.592817+00:00", "scholar": "Todd R. Zenger", "status": "updated", "changes": {"note": "first_fetch"}}
+{"run_id": "20270101T090735Z", "timestamp": "2027-01-01T09:07:36.959854+00:00", "scholar": "Dennis J. Zhang", "status": "updated", "changes": {"removed_coauthors": ["Tat Y. Chan"]}}
+{"run_id": "20270101T090735Z", "timestamp": "2027-01-01T09:07:37.378589+00:00", "scholar": "Todd R. Zenger", "status": "no_change", "changes": {}}
+{"run_id": "20270101T090735Z", "timestamp": "2027-01-01T09:07:37.735204+00:00", "scholar": "Jason Scott Snyder", "status": "updated", "changes": {"note": "first_fetch"}}
+{"run_id": "20270101T090735Z", "timestamp": "2027-01-01T09:07:38.076348+00:00", "scholar": "Dennis J. Zhang", "status": "updated", "changes": {"new_coauthors": ["Jing-Sheng Jeannette Song", "Maximiliano Udenio"], "removed_coauthors": ["Ming Hu", "Jing-Sheng Song", "Maxi Udenio", "Mengxin Wang", "Tat Y. Chan"], "updated_coauthor_recency": [{"id": "https://openalex.org/A5084501146", "old_year": 2020, "new_year": 2026}]}}
+{"run_id": "20270101T090735Z", "timestamp": "2027-01-01T09:07:38.429281+00:00", "scholar": "Lamar Pierce", "status": "no_change", "changes": {}}
+{"run_id": "20270101T090735Z", "timestamp": "2027-01-01T09:07:38.835664+00:00", "scholar": "Jason Scott Snyder", "status": "no_change", "changes": {}}
+{"run_id": "20270101T090735Z", "timestamp": "2027-01-01T09:07:39.195504+00:00", "scholar": "Jason Scott Snyder", "status": "updated", "changes": {"new_coauthors": ["T.\u00a0R. Zhang", "Rachel Smith", "Likitha Mallela"], "removed_coauthors": ["Bonnie A. Lee"]}}
+{"run_id": "20270101T090735Z", "timestamp": "2027-01-01T09:07:39.631699+00:00", "scholar": "Kristina McElheran", "status": "no_change", "changes": {}}
+{"run_id": "20270101T090735Z", "timestamp": "2027-01-01T09:07:35.343288+00:00", "scholar": "__summary__", "status": "summary", "changes": {"total_checked": 11, "updated": 5, "no_change": 6, "fetch_failed": 0}}
